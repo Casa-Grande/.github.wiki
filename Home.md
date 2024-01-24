@@ -92,7 +92,28 @@ Servisofts al ser una empresa especializada en software, que incluye el alojamie
 
 ## Actualizaciones de la App
 
+![DALL·E 2024-01-24 01 54 19 - A conceptual image representing app updates  The scene depicts a smartphone screen with various app icons, each with a small progress bar or notificat](https://github.com/Casa-Grande/.github/assets/7370358/3b4c9c70-649e-4ab0-814c-9e7d794a8152)
 
 Las actualizaciones de la app tentran un precio fijo segun evaluacion del alcance del requerimiento. Lo que quiere decir que segun la dificultad de lo solicitado sera el precio.
 
+## Mantenimento de la integración Qr
+
+La integración con el banco ganadero tiene un costo de mantenimiento mensual.
+
+### Formas de pago
+
+- 1) 1% de los insgresos mensuales por la App.
+- 1) Costo mensual por mantenimiento `$us 800` 
+
+## Conclusión
+
+### Instalación In House
+
+Costo instalacion Proximado `$us 18.000`
+Costo mensual `$us 700`
+
+### Servisofts monto fijo mensual
+
+Servidores `$us 300 / mes`
+Soporte 24/7 `$us 700 / mes`
 
