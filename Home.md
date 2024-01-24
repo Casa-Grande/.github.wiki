@@ -103,7 +103,7 @@ La integración con el banco ganadero tiene un costo de mantenimiento mensual.
 ### Formas de pago
 
 - 1) 1% de los insgresos mensuales por la App.
-- 1) Costo mensual por mantenimiento `$us 800` 
+- 1) Costo mensual por mantenimiento `$us 700` 
 
 ## Conclusión
 
