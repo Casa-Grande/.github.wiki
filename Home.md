@@ -83,10 +83,9 @@ La instalacíón in house funciona de la siguiente manera:
 
 Recuerda que esto es solamente instalar todo el las oficinas de Casa Grande. Esto requerirá de una persona encargada con un nivel de conocimiento un poco avanzado. (Aprox Bs 3.500 / mes)
 
-### Mantenimiento con cobro porcentual
-
-![DALL·E 2024-01-24 01 36 57 - A conceptual image representing online servers with a focus on percentage-based billing  The image shows a large digital screen displaying various gra](https://github.com/Casa-Grande/.github/assets/7370358/5b15916e-4a98-4b06-8976-1402589e7e4a)
-
 ### Mantenimiento con monto fijo mensual
 
-![DALL·E 2024-01-24 01 37 43 - A conceptual image representing online servers with a focus on fixed monthly costs  The image shows a large digital screen displaying various graphs a](https://github.com/Casa-Grande/.github/assets/7370358/b097fa7b-1b5d-4e89-9797-19ae1636761e)
+Servisofts al ser una empresa dedicada netamente al rubro del software, ya cuenta con servidores especializados y brida el servicio de monto fijo mensual.
+
+Para tener sus aplicaciones alojadas en los servidores de Servisofts Srl. con un equipo de atención 24/7 en prevencion de caidas.
+
