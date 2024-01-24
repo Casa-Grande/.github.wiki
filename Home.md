@@ -14,3 +14,6 @@ En esta Wiki, exploraremos en profundidad cada aspecto de Casa Grande, desde su 
 Ya sea que sea un administrador que busca maximizar la efectividad de Casa Grande en la gestión de eventos, un cliente interesado en descubrir cómo comprar entradas y reservar mesas de manera eficiente o simplemente alguien curioso por conocer más sobre esta emocionante aplicación, nuestra Wiki está diseñada para satisfacer todas sus necesidades de información.
 
 ¡Adéntrese en el mundo de Casa Grande y descubra cómo esta aplicación está revolucionando la forma en que vivimos y disfrutamos de eventos en el centro de eventos Casa Grande!
+
+
+![ezgif-3-9c713476db](https://github.com/Casa-Grande/.github/assets/35882906/5ac7422a-7029-4053-9a53-bab491831d9c)
