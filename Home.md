@@ -45,11 +45,13 @@ Servisofts realiza la compra del hadware necesario y se desarrolla la integraci�
 
 ![DALL·E 2024-01-24 01 33 38 - A detailed image of an in-house server installation  The room is filled with multiple server racks, neatly organized and securely mounted  Each rack c](https://github.com/Casa-Grande/.github/assets/7370358/25a14ee3-62ab-4901-b2fc-0388000de5dd)
 
-La instalacíón in house funciona de la siguiente manera:
-Casa Grande compra los equipos necesarios y Servisofts cobra la instalación.
+La instalacíón in house se refiere a que la empresa Casa Grande está dispuesta a invertir en infraestructura para su DataCenter. 
+Esto funciona de la siguiente manera:
+Casa Grande compra los equipos necesarios prepara su ambiente en sus oficinas y Servisofts realiza la instalación de todo el entorno.
 
 |Equipo|Descripcion|Precio|
 |-------|--------|-------|
+|Habitación|Una habitación pequeña, cerrada con aire acondicionado 24/7|$US 300 / mes|
 |Internet|Servicio de internet empresarial banda ancha con ip publica (Tigo)|$US 100 / mes|
 |Internet|Servicio de internet empresarial banda ancha con ip publica (Entel)|$US 100 / mes|
 |Firewall VPN|Firewal Hillstone SG6000|$US 2.000 un solo pago|
@@ -57,12 +59,19 @@ Casa Grande compra los equipos necesarios y Servisofts cobra la instalación.
 |Server|Servidor de servicios |$US xx.xxx un solo pago|
 |Instalacion|Costo de la instalación |$US 3.000 un solo pago|
 
-Recuerda que esto es solamente instalar todo el las oficinas de Casa Grande. Esto requerirá de una persona encargada con un nivel de conocimiento un poco avanzado. (Aprox Bs 3.500 / mes)
+Recuerda que esto es solamente instalar todo en las oficinas de Casa Grande. Esto requerirá de una persona encargada con un nivel de conocimiento un poco avanzado. (Aprox Bs 3.500 / mes)
 
 ### Mantenimiento con monto fijo mensual
 ![DALL·E 2024-01-24 01 49 11 - A conceptual image representing online servers with a focus on fixed monthly costs  The image shows a large digital screen displaying various graphs a](https://github.com/Casa-Grande/.github/assets/7370358/7f656ed6-578f-439c-924a-8602542b3c58)
 
-Servisofts al ser una empresa especializada en software, que incluye el alojamiento de aplicaciones en sus servidores con un equipo de atención disponible 24/7 para prevenir caídas. El costo de este servicio es de 
+En Servisofts pensamos en las necesidades de nuestros clientes, es por esto que sabiendo el costo de mantener un DataCenter funcionando 24/7, ofrecemos en una solución con monto fijo mensual.
+
+Esto incluye:
+
+- Servidores físicos en nuestras oficinas.
+- Equipo de personas atendiendo posibles problemas.
+- Atencion de llamadas 24/7.
+- Backups diarios de la información para mantenernos seguros.
 
 `$us 300 / mes` .
 
@@ -70,7 +79,9 @@ Servisofts al ser una empresa especializada en software, que incluye el alojamie
 
 ![DALL·E 2024-01-24 01 54 19 - A conceptual image representing app updates  The scene depicts a smartphone screen with various app icons, each with a small progress bar or notificat](https://github.com/Casa-Grande/.github/assets/7370358/3b4c9c70-649e-4ab0-814c-9e7d794a8152)
 
-Las actualizaciones de la app tentran un precio fijo segun evaluacion del alcance del requerimiento. Lo que quiere decir que segun la dificultad de lo solicitado sera el precio.
+Las actualizaciones de la app son requerimientos nuevos que van apareciendo conforme se va utilizando la app y los dueños encuentran nuevas funcionalidades necesarias para mejorar su productividad.
+
+Estas tendrán un precio fijo segun evaluación del alcance del requerimiento. Lo que quiere decir que segun la dificultad de lo solicitado será el precio establecido.
 
 ## Mantenimento de la integración Qr
 
@@ -78,8 +89,10 @@ La integración con el banco ganadero tiene un costo de mantenimiento mensual.
 
 ### Formas de pago
 
-- 1) 1% de los insgresos mensuales por la App.
-- 1) Costo mensual por mantenimiento `$us 700` 
+Puede escojer cualquier de estas formas de pago.
+
+- 1% de los insgresos mensuales por la App.
+- Costo mensual por mantenimiento `$us 700` 
 
 ## Conclusión
 
@@ -87,13 +100,16 @@ Queda pendiente el pago de `$us 1.500` de la app ya desarrollada.
 
 ### Instalación In House
 
-- Costo instalacion Proximado `$us 18.000`
-- Costo mensual `$us 700`
+- Costo instalacion Proximado `$us 18.000` (Este costo incluye los equipos necesarios).
+- Costo mensual `$us 1.000` (Esto incluye el consumo de luz del servidor, los dos internet y el encargado)
 
 ### Servisofts monto fijo mensual
 
-- Servidores `$us 300 / mes`
-- Soporte 24/7 `$us 700 / mes` o `1 %`
+- Servidores `$us 300 / mes` (Alojamiento en nuestros servidores y soporte 24/7 por el equipo)
+- Soporte 24/7 `$us 700 / mes` o `1 %`  (Para mentener la conexion con el BG puedes escojer cualquiera de estos precios)
+
+
+
 
 Saludos
 
