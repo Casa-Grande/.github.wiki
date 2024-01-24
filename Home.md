@@ -2,7 +2,6 @@
 
 
 ![logosolo](https://github.com/Casa-Grande/.github/assets/7370358/2914203a-8abc-4a8e-8df5-fde7fc69a189)
-![ezgif-3-fdb21dc958](https://github.com/Casa-Grande/.github/assets/35882906/b9d5a2fe-3799-40d8-89c0-c090fc681ce0)
 
 ## Introducción
 
@@ -12,7 +11,7 @@ Bienvenidos a la Wiki de Casa Grande, la plataforma de referencia para obtener i
 
 Casa Grande es mucho más que una simple aplicación; es un portal integral que transforma la experiencia de planificar y disfrutar de eventos en el centro de eventos más destacado de la región. Desde la gestión de eventos y la asignación de mesas mediante un algoritmo de búsqueda de pares desarrollado por Servisofts Srl, hasta el proceso de compra de entradas y la reserva de mesas con la comodidad de un carrito de compras y pagos a través de códigos QR, esta aplicación redefine la forma en que interactuamos con eventos y entretenimiento.
 
-
+![ezgif-3-fdb21dc958](https://github.com/Casa-Grande/.github/assets/35882906/b9d5a2fe-3799-40d8-89c0-c090fc681ce0)
 
 En esta Wiki, exploraremos en profundidad cada aspecto de Casa Grande, desde su historia y desarrollo hasta sus características técnicas, usos prácticos, consejos para administradores y usuarios, así como datos sobre ventas y comisiones. Nuestro objetivo es proporcionar a los visitantes una visión completa de Casa Grande, permitiéndoles aprovechar al máximo esta herramienta innovadora.
 
