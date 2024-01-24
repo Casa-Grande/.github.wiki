@@ -67,7 +67,14 @@ En resumen, la instalación y el mantenimiento adecuado del software son esencia
 
 ### Instalación in House
 
+![DALL·E 2024-01-24 01 33 38 - A detailed image of an in-house server installation  The room is filled with multiple server racks, neatly organized and securely mounted  Each rack c](https://github.com/Casa-Grande/.github/assets/7370358/25a14ee3-62ab-4901-b2fc-0388000de5dd)
+
+La instalacíon in house 
+
 ### Mantenimiento con cobro porcentual
+
+![DALL·E 2024-01-24 01 36 57 - A conceptual image representing online servers with a focus on percentage-based billing  The image shows a large digital screen displaying various gra](https://github.com/Casa-Grande/.github/assets/7370358/5b15916e-4a98-4b06-8976-1402589e7e4a)
 
 ### Mantenimiento con monto fijo mensual
 
+![DALL·E 2024-01-24 01 37 43 - A conceptual image representing online servers with a focus on fixed monthly costs  The image shows a large digital screen displaying various graphs a](https://github.com/Casa-Grande/.github/assets/7370358/b097fa7b-1b5d-4e89-9797-19ae1636761e)
