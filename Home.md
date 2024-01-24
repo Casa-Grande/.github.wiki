@@ -20,3 +20,17 @@ Ya sea que sea un administrador que busca maximizar la efectividad de Casa Grand
 ¡Adéntrese en el mundo de Casa Grande y descubra cómo esta aplicación está revolucionando la forma en que vivimos y disfrutamos de eventos en el centro de eventos Casa Grande!
 ![ezgif-3-5e9e245e0e](https://github.com/Casa-Grande/.github/assets/35882906/427f930e-507a-4079-b68f-969b0e11ad53)
 
+
+## Tiempos y precios
+
+- Costo de la aplicación `$US 3.000`
+- Se realizó el primer depósito de `$US 1.500`
+- Se desarrolló la aplicación completamente.
+- Tiempo de desarrollo 3 meses.
+
+## Inconvenientes
+
+Casa Grande realiza un análisis de los procesos de la App, y determina que no es conveniente utilizar una pasarela de pagos porque las pasarelas retienen tu efectivo y te lo entragan despues de cierta cantidad de tiempo.
+
+Casa Grande solicita una Integración Qr con el Banco Ganadero. Para esta integración era necesaria una [VPN](https://en.wikipedia.org/wiki/Virtual_private_network)
+
