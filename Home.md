@@ -107,6 +107,8 @@ La integración con el banco ganadero tiene un costo de mantenimiento mensual.
 
 ## Conclusión
 
+Queda pendiente el pago de `$us 1.500` de la app ya desarrollada.
+
 ### Instalación In House
 
 - Costo instalacion Proximado `$us 18.000`
@@ -115,5 +117,8 @@ La integración con el banco ganadero tiene un costo de mantenimiento mensual.
 ### Servisofts monto fijo mensual
 
 - Servidores `$us 300 / mes`
-- Soporte 24/7 `$us 700 / mes`
+- Soporte 24/7 `$us 700 / mes` o `1 %`
 
+Saludos
+
+Servisofts Srl.
