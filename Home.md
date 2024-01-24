@@ -2,6 +2,7 @@
 
 
 ![logosolo](https://github.com/Casa-Grande/.github/assets/7370358/2914203a-8abc-4a8e-8df5-fde7fc69a189)
+![ezgif-3-fdb21dc958](https://github.com/Casa-Grande/.github/assets/35882906/b9d5a2fe-3799-40d8-89c0-c090fc681ce0)
 
 ## Introducción
 
