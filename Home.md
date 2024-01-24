@@ -70,7 +70,7 @@ En resumen, la instalación y el mantenimiento adecuado del software son esencia
 ![DALL·E 2024-01-24 01 33 38 - A detailed image of an in-house server installation  The room is filled with multiple server racks, neatly organized and securely mounted  Each rack c](https://github.com/Casa-Grande/.github/assets/7370358/25a14ee3-62ab-4901-b2fc-0388000de5dd)
 
 La instalacíón in house funciona de la siguiente manera:
-- Casa Grande compra los equipos necesarios y Servisofts cobra la instalación.
+Casa Grande compra los equipos necesarios y Servisofts cobra la instalación.
 
 |Equipo|Descripcion|Precio|
 |-------|--------|-------|
@@ -84,8 +84,13 @@ La instalacíón in house funciona de la siguiente manera:
 Recuerda que esto es solamente instalar todo el las oficinas de Casa Grande. Esto requerirá de una persona encargada con un nivel de conocimiento un poco avanzado. (Aprox Bs 3.500 / mes)
 
 ### Mantenimiento con monto fijo mensual
+![DALL·E 2024-01-24 01 49 11 - A conceptual image representing online servers with a focus on fixed monthly costs  The image shows a large digital screen displaying various graphs a](https://github.com/Casa-Grande/.github/assets/7370358/7f656ed6-578f-439c-924a-8602542b3c58)
 
 Servisofts al ser una empresa dedicada netamente al rubro del software, ya cuenta con servidores especializados y brida el servicio de monto fijo mensual.
 
-Para tener sus aplicaciones alojadas en los servidores de Servisofts Srl. con un equipo de atención 24/7 en prevencion de caidas.
+Para tener sus aplicaciones alojadas en los servidores de Servisofts Srl. con un equipo de atención 24/7 en prevencion de caídas.
+
+El costo es de `$us 300 / mes`.
+
+
 
