@@ -69,7 +69,12 @@ En resumen, la instalación y el mantenimiento adecuado del software son esencia
 
 ![DALL·E 2024-01-24 01 33 38 - A detailed image of an in-house server installation  The room is filled with multiple server racks, neatly organized and securely mounted  Each rack c](https://github.com/Casa-Grande/.github/assets/7370358/25a14ee3-62ab-4901-b2fc-0388000de5dd)
 
-La instalacíon in house 
+La instalacíón in house funciona de la siguiente manera:
+- Casa Grande compra los equipos necesarios y Servisofts cobra la instalación.
+
+|Equipo|Descripcion|Precio|
+|-------|--------|-------|
+|Equipo|Descripcion|Precio|
 
 ### Mantenimiento con cobro porcentual
 
