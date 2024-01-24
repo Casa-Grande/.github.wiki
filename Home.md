@@ -74,7 +74,14 @@ La instalacíón in house funciona de la siguiente manera:
 
 |Equipo|Descripcion|Precio|
 |-------|--------|-------|
-|Equipo|Descripcion|Precio|
+|Internet|Servicio de internet empresarial banda ancha con ip publica (Tigo)|$US 100 / mes|
+|Internet|Servicio de internet empresarial banda ancha con ip publica (Entel)|$US 100 / mes|
+|Firewall VPN|Firewal Hillstone SG6000|$US 2.000 un solo pago|
+|Server|Servidor Nginx para proxi inverso|$US x.xxx un solo pago|
+|Server|Servidor de servicios |$US xx.xxx un solo pago|
+|Instalacion|Costo de la instalación |$US 3.000 un solo pago|
+
+Recuerda que esto es solamente instalar todo el las oficinas de Casa Grande. Esto requerirá de una persona encargada con un nivel de conocimiento un poco avanzado. (Aprox Bs 3.500 / mes)
 
 ### Mantenimiento con cobro porcentual
 
