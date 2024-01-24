@@ -5,3 +5,12 @@
 
 ## Introducción
 
+Bienvenidos a la Wiki de Casa Grande, la plataforma de referencia para obtener información detallada y actualizada sobre la innovadora aplicación destinada a la venta de entradas y reservas de mesas en el prestigioso centro de eventos Casa Grande. Esta enciclopedia digital es su recurso definitivo para explorar todos los aspectos de esta aplicación única y sus funcionalidades.
+
+Casa Grande es mucho más que una simple aplicación; es un portal integral que transforma la experiencia de planificar y disfrutar de eventos en el centro de eventos más destacado de la región. Desde la gestión de eventos y la asignación de mesas mediante un algoritmo de búsqueda de pares desarrollado por Servisofts Srl, hasta el proceso de compra de entradas y la reserva de mesas con la comodidad de un carrito de compras y pagos a través de códigos QR, esta aplicación redefine la forma en que interactuamos con eventos y entretenimiento.
+
+En esta Wiki, exploraremos en profundidad cada aspecto de Casa Grande, desde su historia y desarrollo hasta sus características técnicas, usos prácticos, consejos para administradores y usuarios, así como datos sobre ventas y comisiones. Nuestro objetivo es proporcionar a los visitantes una visión completa de Casa Grande, permitiéndoles aprovechar al máximo esta herramienta innovadora.
+
+Ya sea que sea un administrador que busca maximizar la efectividad de Casa Grande en la gestión de eventos, un cliente interesado en descubrir cómo comprar entradas y reservar mesas de manera eficiente o simplemente alguien curioso por conocer más sobre esta emocionante aplicación, nuestra Wiki está diseñada para satisfacer todas sus necesidades de información.
+
+¡Adéntrese en el mundo de Casa Grande y descubra cómo esta aplicación está revolucionando la forma en que vivimos y disfrutamos de eventos en el centro de eventos Casa Grande!
