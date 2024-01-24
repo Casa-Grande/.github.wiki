@@ -33,5 +33,11 @@ Ya sea que sea un administrador que busca maximizar la efectividad de Casa Grand
 
 Casa Grande realiza un análisis de los procesos de la App, y determina que no es conveniente utilizar una pasarela de pagos porque las pasarelas retienen tu efectivo y te lo entragan despues de cierta cantidad de tiempo.
 
-Casa Grande solicita una Integración Qr con el Banco Ganadero. Para esta integración era necesaria una [VPN](https://en.wikipedia.org/wiki/Virtual_private_network)
+Casa Grande solicita una Integración Qr directa a su cuenta con el Banco Ganadero. Para esta integración era necesaria una [VPN IPSEC IKEV2](https://en.wikipedia.org/wiki/Virtual_private_network) la cual necesitaba un hadware que lo soporte.
+
+## Solucionando incovenientes
+
+Servisofts realiza la compra del hadware necesario y se desarrolla la integración entre las oficinas de Servisofts Srl con el Banco Ganadero.
+
+Ahora ya estando integrados y generando QR directamente a las cuentas del banco Ganadero tenemos tres caminos.
 
