@@ -86,11 +86,13 @@ Recuerda que esto es solamente instalar todo el las oficinas de Casa Grande. Est
 ### Mantenimiento con monto fijo mensual
 ![DALL·E 2024-01-24 01 49 11 - A conceptual image representing online servers with a focus on fixed monthly costs  The image shows a large digital screen displaying various graphs a](https://github.com/Casa-Grande/.github/assets/7370358/7f656ed6-578f-439c-924a-8602542b3c58)
 
-Servisofts al ser una empresa dedicada netamente al rubro del software, ya cuenta con servidores especializados y brida el servicio de monto fijo mensual.
+Servisofts al ser una empresa especializada en software, que incluye el alojamiento de aplicaciones en sus servidores con un equipo de atención disponible 24/7 para prevenir caídas. El costo de este servicio es de 
 
-Para tener sus aplicaciones alojadas en los servidores de Servisofts Srl. con un equipo de atención 24/7 en prevencion de caídas.
+`$us 300 / mes` .
 
-El costo es de `$us 300 / mes`.
+## Actualizaciones de la App
 
+
+Las actualizaciones de la app tentran un precio fijo segun evaluacion del alcance del requerimiento. Lo que quiere decir que segun la dificultad de lo solicitado sera el precio.
 
 
