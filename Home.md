@@ -41,30 +41,6 @@ Servisofts realiza la compra del hadware necesario y se desarrolla la integraci�
 
 ## Propuestas de mantenimiento y puesta en marcha
 
-
-Nos gustaría enfatizar la importancia de la instalación y el mantenimiento adecuado del software que ha adquirido o planea utilizar. Entendemos que puede parecer un proceso adicional, pero queremos destacar por qué es sumamente necesario para su experiencia satisfactoria y segura.
-
-Instalación del Software:
-
-1. Funcionalidad Óptima: La instalación adecuada garantiza que todas las características y funcionalidades del software estén disponibles y funcionando correctamente. Esto le permite aprovechar al máximo las capacidades de la aplicación.
-
-2. Seguridad: Una instalación adecuada también incluye configuraciones de seguridad necesarias para proteger sus datos y sistemas. Esto es crucial para prevenir amenazas cibernéticas y garantizar que sus información esté resguardada.
-
-3. Compatibilidad: Durante la instalación, se verifican las compatibilidades con su sistema operativo y otros programas. Esto ayuda a evitar conflictos y problemas técnicos futuros.
-
-Mantenimiento del Software:
-
-1. Actualizaciones: El mantenimiento periódico incluye la instalación de actualizaciones y parches de seguridad. Estas actualizaciones mejoran la estabilidad, la eficiencia y resuelven posibles problemas conocidos. Ignorarlas podría dejar su sistema vulnerable.
-
-2. Rendimiento Continuo: El mantenimiento también incluye la limpieza y optimización del software. Esto asegura un rendimiento continuo y evita la ralentización con el tiempo.
-
-3. Soporte Técnico: Mantener el software actualizado facilita la recepción de soporte técnico efectivo en caso de problemas. Los proveedores de software suelen ofrecer asistencia más eficaz si está utilizando la versión más reciente.
-
-4. Seguridad: Las actualizaciones también incluyen correcciones de seguridad. No mantener el software actualizado podría exponerlo a vulnerabilidades y ataques cibernéticos.
-
-En resumen, la instalación y el mantenimiento adecuado del software son esenciales para garantizar su funcionamiento óptimo, la seguridad de sus datos y sistemas, así como para recibir el mejor soporte posible. Entendemos que puede parecer un proceso adicional, pero estamos aquí para brindarle orientación y asistencia en todo momento. Su inversión en la instalación y el mantenimiento valdrá la pena para una experiencia de software sin problemas y segura.
-
-
 ### Instalación in House
 
 ![DALL·E 2024-01-24 01 33 38 - A detailed image of an in-house server installation  The room is filled with multiple server racks, neatly organized and securely mounted  Each rack c](https://github.com/Casa-Grande/.github/assets/7370358/25a14ee3-62ab-4901-b2fc-0388000de5dd)
