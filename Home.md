@@ -109,11 +109,11 @@ La integración con el banco ganadero tiene un costo de mantenimiento mensual.
 
 ### Instalación In House
 
-Costo instalacion Proximado `$us 18.000`
-Costo mensual `$us 700`
+- Costo instalacion Proximado `$us 18.000`
+- Costo mensual `$us 700`
 
 ### Servisofts monto fijo mensual
 
-Servidores `$us 300 / mes`
-Soporte 24/7 `$us 700 / mes`
+- Servidores `$us 300 / mes`
+- Soporte 24/7 `$us 700 / mes`
 
